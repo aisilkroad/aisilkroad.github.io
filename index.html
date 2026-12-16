@@ -786,6 +786,12 @@ body{background:linear-gradient(180deg,#582a7d 0%,#64348a 30%,#7a489f 65%,#9a66b
   .wmt::after{animation:sheen2 2.6s cubic-bezier(.45,.05,.3,1) 1300ms both}
   @keyframes sheen2{from{background-position:-160% 0}to{background-position:160% 0}}
 }
+
+/* owner / contact block in the footer */
+.owner{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:clamp(40px,5vw,64px);padding:22px 28px;border:1px solid var(--edge);border-radius:16px;background:rgba(30,8,58,.35)}
+.owner-l{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.owner b{font-size:var(--s-lead);font-weight:700;color:#fff}
+.owner a{color:#fff;font-size:var(--s-body);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.5)}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -983,7 +989,8 @@ body{background:linear-gradient(180deg,#582a7d 0%,#64348a 30%,#7a489f 65%,#9a66b
     <h2 class="rv" id="close-h">See you on AI Silk Road.</h2>
     <p class="rv">The fastest-growing AI community &amp; marketplace.</p>
     <a class="contact rv" href="https://discord.gg/V8RQE7hUBn"><span>discord.gg/</span><span>aisilkroad</span></a>
-    <div class="meta"><a href="https://discord.gg/V8RQE7hUBn">Discord</a><a href="https://www.threads.com/@ai_sroad">Threads @ai_sroad</a><span>Revolut or USDT</span><span>© 2026 AI Silk Road</span><a href="#top">Back to top ↑</a></div>
+    <div class="owner rv" id="contact"><span class="owner-l">Owner &amp; contact</span><b>Dorian Cor</b><a href="mailto:doriancor123@gmail.com">doriancor123@gmail.com</a></div>
+    <div class="meta"><a href="https://discord.gg/V8RQE7hUBn">Discord</a><a href="https://www.threads.com/@ai_sroad">Threads @ai_sroad</a><a href="contact.html">Contact &amp; Imprint</a><span>Revolut or USDT</span><span>© 2026 AI Silk Road · Dorian Cor</span><a href="#top">Back to top ↑</a></div>
   </div>
 </footer>
 
